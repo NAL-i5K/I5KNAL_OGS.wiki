@@ -1,6 +1,6 @@
 By hosting several genome projects, I5K Workspace@NAL team has found a great amount of formatting errors that could happen in GFF3 format. Here we separated these found errors into three major category: (1) Intra-model: Multiple features within a model (Ema), (2) Inter-model: Multiple features across a model (Emr), and (3) Single Feature (Esf).
 
-# Intra-model: Multiple features within a model (Ema)
+### Intra-model: Multiple features within a model (Ema)
 The error category of 'Single Feature' collects all kinds of formatting errors that could be found by together considering multiple features within a gene model, such as gene, mRNA, exon, and CDS features. An error belongs to this category would be bound to an 'Error_Code' starting with 'Ema'. 
 
 |Error_Code|Error_Tag|Error_Description|Note|
@@ -13,7 +13,7 @@ The error category of 'Single Feature' collects all kinds of formatting errors t
 |Ema0006|Wrong phase|Wrong phase|Done|
 |Ema0007|Inconsistent CDS strand with parent|Inconsistent CDS strand with parent|Done|
 
-# Inter-model: Multiple features across a model (Emr)
+### Inter-model: Multiple features across a model (Emr)
 The error category of 'Single Feature' collects all kinds of formatting errors that could be found by the comparison between multiple gene models. An error belongs to this category would be bound to an 'Error_Code' starting with 'Emr'. 
 
 |Error_Code|Error_Tag|Error_Description|Note|
@@ -24,7 +24,7 @@ The error category of 'Single Feature' collects all kinds of formatting errors t
 |Emr0004|models with distant isoforms|distant isoforms|**_TBA_**|
 |Emr0005|Duplicate ID|Duplicate ID|Done|
 
-# Single Feature (Esf)
+### Single Feature (Esf)
 The error category of 'Single Feature' collects all kinds of formatting errors that could be found by searching the gff file line by line. An error belongs to this category would be bound to an 'Error_Code' starting with 'Esf'. 
 
 |Error_Code|Error_Tag|Error_Description|Note|
