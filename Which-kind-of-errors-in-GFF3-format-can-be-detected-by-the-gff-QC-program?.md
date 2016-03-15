@@ -1,7 +1,7 @@
 By hosting several genome projects, I5K Workspace@NAL team has found a great amount of formatting errors that could happen in GFF3 format. Errors are detected by reviewing three types of feature sets in a GFF3 file, and thus are grouped into three categories (Error category – feature type): Intra-model errors (Ema) – multiple features within a model; Inter-model errors (Emr) – multiple features across models; and single feature errors (Esf) – each single feature.
 
 ### Intra-model: Multiple features within a model (Ema)
-The error category of 'Single Feature' collects all kinds of formatting errors that could be found by together considering multiple features within a gene model, such as gene, mRNA, exon, and CDS features. An error belongs to this category would be bound to an 'Error_Code' starting with 'Ema'. 
+The error category of 'Intra-model' collects all kinds of formatting errors that could be found by together considering multiple features within a gene model, such as gene, mRNA, exon, and CDS features. An error belongs to this category would be bound to an 'Error_Code' starting with 'Ema'. 
 
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
@@ -14,7 +14,7 @@ The error category of 'Single Feature' collects all kinds of formatting errors t
 |Ema0007|Inconsistent CDS strand with parent|Done|
 
 ### Inter-model: Multiple features across models (Emr)
-The error category of 'Single Feature' collects all kinds of formatting errors that could be found by the comparison between multiple gene models. An error belongs to this category would be bound to an 'Error_Code' starting with 'Emr'. 
+The error category of 'Inter-model' collects all kinds of formatting errors that could be found by the comparison between multiple gene models. An error belongs to this category would be bound to an 'Error_Code' starting with 'Emr'. 
 
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
