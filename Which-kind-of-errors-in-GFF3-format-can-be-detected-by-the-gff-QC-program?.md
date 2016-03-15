@@ -13,7 +13,7 @@ The error category of 'Single Feature' collects all kinds of formatting errors t
 |Ema0006|Wrong phase|Done|
 |Ema0007|Inconsistent CDS strand with parent|Done|
 
-### Inter-model: Multiple features across a model (Emr)
+### Inter-model: Multiple features across models (Emr)
 The error category of 'Single Feature' collects all kinds of formatting errors that could be found by the comparison between multiple gene models. An error belongs to this category would be bound to an 'Error_Code' starting with 'Emr'. 
 
 |Error_Code|Error_Tag|Note|
