@@ -2,7 +2,10 @@
 
 By hosting several genome projects, I5K Workspace@NAL team has found a great amount of formatting errors that could happen in GFF3 format. The automated QC procedure detects ~50 types of formatting errors caused by manual curation. Some errors are automatically fixed, whereas other error types need to be manually reviewed by curators or administrators. Curators are provided with a list of errors to correct in Apollo. After a correction period, QC reports are re-generated until no errors remain. 
 
-Errors are detected by reviewing three types of feature sets in a GFF3 file, and thus are grouped into three categories (Error category – feature type): Intra-model errors (Ema) – multiple features within a model; Inter-model errors (Emr) – multiple features across models; and single feature errors (Esf) – each single feature.
+Errors are detected by reviewing three types of feature sets in a GFF3 file, and thus are grouped into three categories (Error category – feature type): 
+* Intra-model errors (Ema) – multiple features within a model
+* Inter-model errors (Emr) – multiple features across models
+* single feature errors (Esf) – each single feature.
 
 ### Intra-model: Multiple features within a model (Ema)
 The error category of 'Intra-model' collects all kinds of formatting errors that could be found by together considering multiple features within a gene model, such as gene, mRNA, exon, and CDS features. An error belongs to this category would be bound to an 'Error_Code' starting with 'Ema'. 
