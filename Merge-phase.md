@@ -17,4 +17,4 @@ Once the merge phase is finished, an OGS is generated, which includes the follow
 
 ### How does the merge work? (explanation based on an example)
 
-[]!(https://raw.githubusercontent.com/NAL-i5K/I5KNAL_OGS/I5KNAL_OGS/wiki_pic/I5KNAL_gff-merge.png)
+![](https://raw.githubusercontent.com/NAL-i5K/I5KNAL_OGS/I5KNAL_OGS/wiki_pic/I5KNAL_gff-merge.png)
