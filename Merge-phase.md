@@ -15,6 +15,6 @@ Once the merge phase is finished, an OGS is generated, which includes the follow
 |IDmapping.csv|ID mapping table between the merged and computationally predicted gene sets|
 |statistics.csv|A file with statistics of the merging procedure|
 
-### How does the merge work? (explanation based on an example)
+### How does the merge work? 
 
 ![](https://raw.githubusercontent.com/NAL-i5K/I5KNAL_OGS/I5KNAL_OGS/wiki_pic/I5KNAL_gff-merge.png)
