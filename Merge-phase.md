@@ -1,5 +1,16 @@
 ## Integration of computationally predicted and manually curated gene models into a non redundant official gene set
 
-The merge relies on curator-supplied information in a mandatory ‘Replaced Models’ Apollo field that specifies which gene models from the computationally predicted gene set should be replaced by the manually curated model. We first separate the manually curated models into five groups: (1) deletion – a model has the status noted as ‘Delete’; (2) simple replacement – a model has a single replace tag; (3) new addition – a model has replace tag noted as ‘NA’; (4) split replacement – a model shares a replace tag with other models; and (5) merged replacement – a model has multiple replace tags. Second, gene models from the computationally predicted gene set are replaced by the manually curated model for each group, except for models in the ‘deletion’ group, which are removed. Model IDs are handled as follows: For simple replacement, the IDs are inherited from the replaced computationally predicted models. For other types of replacement, new unique IDs are assigned. However, if it is the first time to construct an OGS, the pipeline has one additional step to re-assign new unique IDs for all OGS models.
+The merge relies on curator-supplied information in a mandatory ‘Replaced Models’ Apollo field that specifies which gene models from the computationally predicted gene set should be replaced by the manually curated model. 
 
-Once the merge phase is finished, an OGS is generated, which includes the following files: A gff3 file of official gene set; fasta files derived from the gff3 file and genome assembly including 1) transcripts of all types of RNAs; 2) coding sequences of mRNA; and 3) peptide sequences; an ID mapping table between the merged and computationally predicted gene sets; and a file with statistics of the merging procedure.
+We first separate the manually curated models into five groups: (1) deletion – a model has the status noted as ‘Delete’; (2) simple replacement – a model has a single replace tag; (3) new addition – a model has replace tag noted as ‘NA’; (4) split replacement – a model shares a replace tag with other models; and (5) merged replacement – a model has multiple replace tags. 
+
+Second, gene models from the computationally predicted gene set are replaced by the manually curated model for each group, except for models in the ‘deletion’ group, which are removed. Model IDs are handled as follows: For simple replacement, the IDs are inherited from the replaced computationally predicted models. For other types of replacement, new unique IDs are assigned. However, if it is the first time to construct an OGS, the pipeline has one additional step to re-assign new unique IDs for all OGS models.
+
+Once the merge phase is finished, an OGS is generated, which includes the following files: 
+* .gff - A gff3 file of official gene set
+* .fa - fasta files derived from the gff3 file and genome assembly including, 
+** transcripts of all types of RNAs; 
+** coding sequences of mRNA; 
+** peptide sequences
+* IDmapping.csv - ID mapping table between the merged and computationally predicted gene sets
+* statistics.csv - a file with statistics of the merging procedure.
