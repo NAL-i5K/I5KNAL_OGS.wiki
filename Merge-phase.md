@@ -3,11 +3,12 @@
 The merge relies on curator-supplied information in a mandatory ‘Replaced Models’ Apollo field that specifies which gene models from the computationally predicted gene set should be replaced by the manually curated model. 
 
 We first separate the manually curated models into five groups: 
+ 
 1. deletion – a model has the status noted as ‘Delete’; 
-1. simple replacement – a model has a single replace tag; 
-1. new addition – a model has replace tag noted as ‘NA’; 
-1. split replacement – a model shares a replace tag with other models; and 
-1. merged replacement – a model has multiple replace tags. 
+2. simple replacement – a model has a single replace tag; 
+3. new addition – a model has replace tag noted as ‘NA’; 
+4. split replacement – a model shares a replace tag with other models; and 
+5. merged replacement – a model has multiple replace tags. 
 
 Second, gene models from the computationally predicted gene set are replaced by the manually curated model for each group (see [details](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/Merge-phase#how-does-the-merge-work-back)), except for models in the ‘deletion’ group, which are removed. Model IDs are handled as follows: For simple replacement, the IDs are inherited from the replaced computationally predicted models. For other types of replacement, new unique IDs are assigned. However, if it is the first time to construct an OGS, the pipeline has one additional step to re-assign new unique IDs for all OGS models.
 
