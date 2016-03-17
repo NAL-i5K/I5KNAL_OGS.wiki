@@ -1,2 +1,2 @@
 ### Which kidn of errors can be detected by gff-QC.py
-Currently, ~50 types of formatting errors caused by manual curation can be detected. Please view the wike page of [QC phase](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/QC-phase) for the full list of detected error types.
+Currently, ~50 types of formatting errors can be detected. Please view the wike page of [QC phase](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/QC-phase) for the full list of detected error types.
