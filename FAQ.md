@@ -3,4 +3,5 @@ Currently, ~50 types of formatting errors can be detected. Errors are detected b
 * Intra-model errors (Ema) – multiple features within a model
 * Inter-model errors (Emr) – multiple features across models
 * single feature errors (Esf) – each single feature.
+
 Please view the wike page of [QC phase](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/QC-phase) for the full list of the detected error types.
