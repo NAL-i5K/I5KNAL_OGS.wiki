@@ -11,7 +11,7 @@ Once the merge phase is finished, an OGS is generated, which includes the follow
 |File type|Description|
 |:-----|:-----|
 |.gff | A gff3 file of official gene set|
-|.fa | Fasta files derived from the gff3 file and genome assembly including, \ transcripts of all types of RNAs \ coding sequences of mRNA \ peptide sequences |
+|.fa | Fasta files derived from the gff3 file and genome assembly including, <ul><li>transcripts of all types of RNAs </li><li>coding sequences of mRNA</li><li>peptide sequences</li></ul> |
 
 * IDmapping.csv - ID mapping table between the merged and computationally predicted gene sets
 * statistics.csv - a file with statistics of the merging procedure.
