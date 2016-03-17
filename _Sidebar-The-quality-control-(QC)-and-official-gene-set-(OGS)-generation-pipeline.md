@@ -1,2 +1,0 @@
-* QC phase
-* Merge phase
