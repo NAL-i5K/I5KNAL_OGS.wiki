@@ -9,8 +9,8 @@ Second, gene models from the computationally predicted gene set are replaced by 
 Once the merge phase is finished, an OGS is generated, which includes the following files: 
 * .gff - A gff3 file of official gene set
 * .fa - fasta files derived from the gff3 file and genome assembly including, 
-** transcripts of all types of RNAs; 
-** coding sequences of mRNA; 
-** peptide sequences
+    - transcripts of all types of RNAs; 
+    - coding sequences of mRNA; 
+    - peptide sequences
 * IDmapping.csv - ID mapping table between the merged and computationally predicted gene sets
 * statistics.csv - a file with statistics of the merging procedure.
