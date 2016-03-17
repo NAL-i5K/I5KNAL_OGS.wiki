@@ -7,10 +7,11 @@ We first separate the manually curated models into five groups: (1) deletion –
 Second, gene models from the computationally predicted gene set are replaced by the manually curated model for each group, except for models in the ‘deletion’ group, which are removed. Model IDs are handled as follows: For simple replacement, the IDs are inherited from the replaced computationally predicted models. For other types of replacement, new unique IDs are assigned. However, if it is the first time to construct an OGS, the pipeline has one additional step to re-assign new unique IDs for all OGS models.
 
 Once the merge phase is finished, an OGS is generated, which includes the following files: 
-* .gff - A gff3 file of official gene set
-* .fa - fasta files derived from the gff3 file and genome assembly including, 
+|File type|Description|
+|.gff | A gff3 file of official gene set|
+|.fa | fasta files derived from the gff3 file and genome assembly including, 
     - transcripts of all types of RNAs 
     - coding sequences of mRNA
-    - peptide sequences
+    - peptide sequences |
 * IDmapping.csv - ID mapping table between the merged and computationally predicted gene sets
 * statistics.csv - a file with statistics of the merging procedure.
