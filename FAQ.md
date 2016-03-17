@@ -5,3 +5,6 @@ Currently, ~50 types of formatting errors can be detected. Errors are detected b
 * Single feature errors (Esf) – each single feature.
 
 Please view the wike page of [QC phase](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/QC-phase) for the full list of the detected error types.
+
+### Licensing terms for this project?
+This software/database is a "United States Government Work" under the terms of the United States Copyright Act. It was written as part of the author's official duties as a United States Government employee and thus cannot be copyrighted. This software/database is freely available to the public for use. The National Agriculture Library and the U.S. Government have not placed any restriction on its use or reproduction. (Please see [licence.md](https://github.com/NAL-i5K/I5KNAL_OGS/blob/I5KNAL_OGS/LICENCE.md))
