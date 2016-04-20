@@ -23,4 +23,5 @@ Once the merge phase is finished, an OGS is generated, which includes the follow
 
 ### How does the merge work? ([back](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/Merge-phase#integration-of-computationally-predicted-and-manually-curated-gene-models-into-a-non-redundant-official-gene-set))
 
-![](https://raw.githubusercontent.com/NAL-i5K/I5KNAL_OGS/I5KNAL_OGS/wiki_pic/I5KNAL_gff-merge.png)
+In this pipeline, a GFF3 file is parsed into a structure composed of simple python dict and list. Within a list, every gene model uses a tree structure to store the relationships between parents and children. The figure below showed an example (Gene model 6) how it works on the gff file of computationally predicted gene models. 
+![](https://raw.githubusercontent.com/NAL-i5K/I5KNAL_OGS/I5KNAL_OGS/wiki_pic/I5KNAL_gff-merge_part1.png)
