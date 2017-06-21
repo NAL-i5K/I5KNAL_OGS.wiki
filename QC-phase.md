@@ -12,10 +12,10 @@ The error category of 'Intra-model' collects all kinds of formatting errors that
 
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
-|Ema0001|redundant length of the gene|Done|
+|Ema0001|redundant length of the gene|**_TBA_**|
 |Ema0002|internal stops|**_TBA_**|
 |Ema0003|This feature is not contained within the feature boundaries of parent|Done|
-|Ema0004|Incomplete gene feature that should be contain at least one mRNA, exon, and CDS|Done|
+|Ema0004|Incomplete gene feature that should be contain at least one mRNA, exon, and CDS|**_TBA_**|
 |Ema0005|unusual child features in the type of pseudogene found|Done|
 |Ema0006|Wrong phase|Done|
 |Ema0007|Inconsistent CDS strand with parent|Done|
